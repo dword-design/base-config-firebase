@@ -35,7 +35,7 @@
     "depcheck-package-name": "^5.0.0",
     "execa": "^9.6.1",
     "fs-extra": "^11.3.2",
-    "globby": "^16.0.0",
+    "globby": "^17.0.0",
     "mkdist": "^2.4.1"
   },
   "devDependencies": {
